@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "SpatialData System",
+  "productName": "鼎飞益矿井喷雾降尘智能管控系统",
   "version": "0.1.1",
   "identifier": "com.biosphere.spatialdata-system",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "SpatialData System",
+        "title": "鼎飞益矿井喷雾降尘智能管控系统",
         "width": 1200,
         "height": 800,
         "minWidth": 800,

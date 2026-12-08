@@ -9,7 +9,7 @@ import PersonRoundedIcon from "@mui/icons-material/PersonRounded";
 import type { KeyboardEvent } from "react";
 import SelectContent from "./SelectContent";
 import MenuContent from "./MenuContent";
-import CardAlert from "./CardAlert";
+// import CardAlert from "./CardAlert";  // 2026-11-09 摘除 MUI 模板演示卡片（含硬编码假版本号）
 import OptionsMenu from "./OptionsMenu";
 import { useLayoutStore } from "../../store/layoutStore";
 import { useAuthStore } from "../../store/authStore";
@@ -132,7 +132,7 @@ export default function SideMenu() {
         }}
       >
         <MenuContent collapsed={sidebarCollapsed} />
-        {!sidebarCollapsed && <CardAlert />}
+        {/* {!sidebarCollapsed && <CardAlert />} */}
       </Box>
       {authEnabled && isAuthRequired && (
         <Box
